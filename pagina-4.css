@@ -1,0 +1,174 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+body {
+    background: #f7e2cc;
+    color: #040202;
+    margin: 0;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 500px;
+    margin: 180px 0 0 420px;
+    padding: 32px;
+    text-align: left;
+}
+
+h2 {
+    color: #040202;
+    font-size: 1.5em;
+    margin-bottom: 24px;
+    font-weight: bold;
+}
+
+.campo-telefone {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 2px solid #d9c7b3;
+    padding-bottom: 8px;
+    margin-bottom: 24px;
+    gap: 6px;
+}
+
+.pais {
+    font-size: 1.2em;
+    background: transparent;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+
+input {
+    width: 50px;
+    padding: 4px 8px;
+    font-size: 1.1em;
+    border: none;
+    background: transparent;
+    color: #d9c7b3;
+    border-radius: 6px;
+    text-align: center;
+    font-weight: bold;
+    margin-right: 4px;
+}
+
+input {
+    width: 310px;
+    padding: 4px 8px;
+    font-size: 1.1em;
+    border: none;
+    background: transparent;
+    color: #13100c;
+    outline: none;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+input::placeholder {
+    color: #dfaf78;
+    opacity: 1;
+}
+
+input {
+    color: #bfa07a;
+    font-size: 1.1em;
+    font-weight: bold;
+}
+
+.responder {
+    margin-top: 40px;
+    width: 150px;
+    height: 50px;
+    background-color: #c9251a;
+    color: #f7e2cc;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+img {
+    display: block;
+    width: 150px;
+    height: 150px;
+}
+
+a img {
+    display: inline-block;
+}
+    
+a {
+    display: inline-block;
+}
+
+.whats {
+    width: 80px;
+    height: 80px;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    cursor: pointer;
+    background-color: #f7e2cc;
+}
+
+@media screen and (max-width: 500px) {
+    .container {
+        max-width: 90vw;
+        margin: 150px auto 0 auto;
+        padding: 16px;
+        text-align: center;
+    }
+    .campo-telefone {
+        width: 100%;
+        display: block;
+        justify-content: flex-start;
+        padding-bottom: 16px;
+    }
+}
+
+.seta-cima {
+    position: absolute;
+    top: 43%;
+    right: 10px;
+    width: 30px;
+    height: 35px;
+    cursor: pointer;
+}
+
+.seta-baixo {
+    position: absolute;
+    top: 49%;
+    right: 10px;
+    width: 30px;
+    height: 35px;
+    cursor: pointer;
+}
+
+
+.seta-cima:hover {
+    transform: scale(1.1);
+    transition: transform 0.2s;
+}
+
+.seta-baixo:hover {
+    transform: scale(1.1);
+    transition: transform 0.2s;
+}
+
+.mensagem-erro {
+  color: #b00020;                  /* tom vermelho elegante */
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  margin-bottom: 10px;             /* espaço entre o aviso e o botão */
+  display: none;
+}
+
+.mensagem-erro.ativo {
+  display: block;
+}
